@@ -1,5 +1,3 @@
-# Stat System
-
 namespace `Systems.StatSystem`
 
 ### Description

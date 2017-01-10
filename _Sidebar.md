@@ -1,4 +1,4 @@
-* [[Wiki Home|RPG-Systems-Wiki]] 🏠
+* [[Wiki Home|Home]] 🏠
  * [[Stat System|StatSystem]] 📊
  * [[Item System|ItemSystem]] ⚔️
  * [[Inventory System|InventorySystem]] 🗃

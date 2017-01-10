@@ -1,4 +1,4 @@
-* [[Home|Home]] 🏠
+* [[Wiki Home|RPG-Systems-Wiki]] 🏠
  * [[Stat System|StatSystem]] 📊
     * [[Interfaces]]
     * [[Enumerations]]

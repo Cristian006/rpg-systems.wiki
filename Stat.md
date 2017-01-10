@@ -1,5 +1,3 @@
-# Stat
-
 class in `Systems.StatSystem`
 
 ### Description

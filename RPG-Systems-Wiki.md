@@ -1,4 +1,4 @@
-# Welcome to the RPGSystems wiki!
+## Welcome to the RPGSystems wiki!
 ### For use with the [Unity Game Engine][6]
 
 _**Notice:** This is a work in progress..._

@@ -50,7 +50,7 @@ Open Editor:
 
 | Class Name | Description |
 | :--------- | :---------- |
-| [Stat][11] | Base Stat Class |
+| [[Stat|Stat]] | Base Stat Class |
 | [StatModifiable][12] | Adds Stat Modifications |
 | [StatAttribute][13] | Adds Stat Linking and Stat Scaling |
 | [StatVital][14] | Adds a Current Value variable to the stat |

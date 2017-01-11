@@ -1,4 +1,4 @@
-class in `Systems.StatSystem` / Inherits from: [[StatModifiable|StatModifiable]] 
+class in [`Systems.StatSystem`](StatSystem) / Inherits from: [`StatModifiable`](StatModifiable)
 
 ### Description
 

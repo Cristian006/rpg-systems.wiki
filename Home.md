@@ -1,5 +1,5 @@
 ## Welcome to the RPGSystems wiki!
-### For use with the [Unity Game Engine][6]
+### For use with the [Unity Game Engine](https://unity3d.com)
 
 _**Notice:** This is a work in progress..._
 

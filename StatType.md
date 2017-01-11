@@ -1,4 +1,4 @@
-`Enum` in [`Systems.StatSystem`](StatSystem)
+enum in [`Systems.StatSystem`](StatSystem)
 
 ### Description
 

@@ -12,16 +12,18 @@ Use the editor window to create more Items ([[Weapon|Weapon]], [[Consumable|Cons
 Open Editor:
 
 - `Ctr + Shift + T`
-- `Window > Systems > Stat Type Editor`
+- `Window > Systems > Item Editor`
 
 ### Contents
 
 1. [Interfaces][1]
-    - All interfaces used in stat system
+    - All interfaces used in item system
 1. [Enumerations][2]
-    - All Enumerations used in stat system
+    - All Enumerations used in item system
 1. [Item][3]
     - Item and all of its extensions
+1. [Databases][4]
+    - Item Databases
 
 ### Interfaces
 
@@ -38,6 +40,13 @@ Open Editor:
 | Class Name | Description |
 | :--------- | :---------- |
 
+### Databases
+
+| Class Name | Description |
+| :--------- | :---------- |
+
+
 [1]: #interfaces
 [2]: #enumerations
 [3]: #Item
+[4]: #Databases

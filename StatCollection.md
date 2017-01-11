@@ -1,4 +1,4 @@
-class in `Systems.StatSystem` / Inherits from: [MonoBehaviour][1]
+class in [`Systems.StatSystem`](StatSystem) / Inherits from: [`MonoBehaviour`][1]
 
 ### Description
 

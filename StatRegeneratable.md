@@ -1,4 +1,4 @@
-class in `Systems.StatSystem` / Inherits from: [[StatVital|StatVital]]
+class in [`Systems.StatSystem`](StatSystem) / Inherits from: [`StatVital`](StatVital)
 
 ### Description
 

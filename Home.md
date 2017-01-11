@@ -10,9 +10,9 @@ A collection of modular and extensible systems commonly found in RPG like games.
 | Name | Description |
 | :--- | :---------- |
 | [[StatSystem|StatSystem]] | This System is what makes up a working stat collection for any object needing a set of stats. Also comes with a Stat Type Editor Window and Database |
-| [ItemSystem][2] | Handles what makes up an Item and it's basic extensions with an Item Editor Window and Database |
-| [InventorySystem][3] | Handles the character's item storage system for in game use. Picking up and storing different types of Items at runtime |
-| [EntitySystem][4] | Handles character set up with Entity Editor Window and Entity Database. |
+| [[ItemSystem|ItemSystem]] | Handles what makes up an Item and it's basic extensions with an Item Editor Window and Database |
+| [[InventorySystem|InvnetorySystem]] | Handles the character's item storage system for in game use. Picking up and storing different types of Items at runtime |
+| [[EntitySystem|EntitySystem]] | Handles character set up with Entity Editor Window and Entity Database. |
 
 [1]: Assets/Systems/StatSystem/StatSystem.md
 [2]: Assets/Systems/ItemSystem/ItemSystem.md

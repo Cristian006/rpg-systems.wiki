@@ -1,4 +1,4 @@
-namespace `Systems.StatSystem`
+namespace [`Systems.StatSystem`](StatSystem)
 
 ### Description
 

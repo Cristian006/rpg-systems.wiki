@@ -1,4 +1,4 @@
-class in `Systems.StatSystem`
+class in [`Systems.StatSystem`](StatSystem)
 
 ### Description
 

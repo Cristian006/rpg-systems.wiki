@@ -9,7 +9,6 @@ using UnityEngine;
 using System.Collections;
 
 public class ExampleClass : MonoBehaviour {
-    public Stat health;
     void Example() {
         //make Example
     }
@@ -26,7 +25,7 @@ public class ExampleClass : MonoBehaviour {
 
 | Name | Description |
 | :--- | :---------- |
-| `GetStat<T>(StatType type)` | returns a stat of type <T> |
+| `GetStat<T>(StatType type)` | Returns a stat of type `T` |
 | `AddStatModifier(StatType target, StatModifier mod, bool update)` | Adds a Stat Modifier to the Target stat and then updates the stat's value. |
 | `RemoveStatModifier(StatType target, StatModifier mod, bool update)` | Removes a Stat Modifier to the Target stat and then updates the stat's value. |
 | `ClearStatModifiers(bool update)` | Clears all stat modifiers from all stats in the collection. |

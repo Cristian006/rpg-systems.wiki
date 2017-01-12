@@ -8,9 +8,20 @@ Added Stat Functionality: `Temporary Stat Value Modification`
 using UnityEngine;
 using System.Collections;
 
-public class ExampleClass : MonoBehaviour {
-    void Example() {
-        //do Example cristian
+public class ExampleClass : MonoBehaviour 
+{
+    //random reference to any object of type entity that has a stat collection class
+    Entity entity;
+    
+    void Example() 
+    {
+        //adds some example modifiers to the entity's health stat
+        entity.Stats.GetStat<StatRegeneratable>(StatType.Health).AddModifier(new StatModBasePercent(1f, false));
+        entity.Stats.GetStat<StatRegeneratable>(StatType.Health).AddModifier(new StatModBaseAdd(50f));
+        entity.Stats.GetStat<StatRegeneratable>(StatType.Health).AddModifier(new StatModBaseAdd(1.0f));
+
+        //updates the health stat's modifier value hence - increasing the health's overall value.
+        entity.Stats.GetStat<StatRegeneratable>(StatType.Health).UpdateModifiers();
     }
 }
 ```
@@ -36,4 +47,4 @@ public class ExampleClass : MonoBehaviour {
 
 | Name | Description |
 | :--- | :---------- |
-| `Value` | Returns the base value of the stat with the added stat modification value |
+| `Value` | Returns the `Base` value of the stat with the added `Modifier` value |

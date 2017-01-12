@@ -9,9 +9,9 @@ using UnityEngine;
 using System.Collections;
 
 public class ExampleClass : MonoBehaviour {
-    public Stat health;
-    void Example() {
-        health = new Stat("Health", 100);
+    void Example() 
+    {
+        var health = new Stat("Health", 100);
         //health.Name = "Health"
         //health.Base = 100
         //health.Value = 100
